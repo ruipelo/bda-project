@@ -1,0 +1,28 @@
+#Datasets
+data/raw/
+data/processed/*
+!data/processed/shots.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Saved model objects
+*.rds
+*.RData
+
+# Operating system files
+.DS_Store
+
+# Credentials and environment variables
+.env
+.env.*
+
+.vscode/
